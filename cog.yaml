@@ -1,0 +1,16 @@
+# cog.yaml
+build:
+  gpu: true
+  python_version: "3.11"
+  system_packages:
+    - "libgl1-mesa-glx"
+    - "libglib2.0-0"
+  python_packages:
+    - "torch==2.1.2"
+    - "transformers>=4.48.0" # Vital para Gemma 3 / MedGemma
+    - "accelerate"
+    - "pillow"
+    - "huggingface_hub"
+    - "numpy"
+
+predict: "predict.py:Predictor"
